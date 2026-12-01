@@ -1,0 +1,8 @@
+{
+  "name": "ais",
+  "version": "1.0.0",
+  "description": "Write tickets and epics, grill plans into docs, amend conventions, and ready PRs.",
+  "author": {
+    "name": "KTHAIS"
+  }
+}

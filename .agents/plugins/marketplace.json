@@ -1,0 +1,32 @@
+{
+  "name": "ais-codex",
+  "interface": {
+    "displayName": "KTHAIS skills for Codex"
+  },
+  "plugins": [
+    {
+      "name": "ais",
+      "source": {
+        "source": "local",
+        "path": "./ais"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ais-max",
+      "source": {
+        "source": "local",
+        "path": "./ais-max"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
